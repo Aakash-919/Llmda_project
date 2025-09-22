@@ -1,0 +1,38 @@
+[tool.poetry]
+name = "llmda-nextword-rnn"
+version = "0.1.0"
+description = "Next-word prediction with LSTM + Attention (Sherlock Holmes corpus)"
+authors = ["Aakash Ajay Singh <you@example.com>"]
+readme = "README.md"
+packages = [{include = "src"}]
+
+
+[tool.poetry.dependencies]
+python = ">=3.9,<3.13"
+numpy = "^1.26.4"
+pandas = "^2.2.2"
+tqdm = "^4.66.5"
+requests = "^2.31.0"
+regex = "^2024.5.15"
+matplotlib = "^3.8.4"
+scikit-learn = "^1.5.1"
+# Needed for tokenization utilities
+nltk = "^3.8.1"
+# Apple Silicon setup (M1/M2/M3)
+tensorflow-macos = "2.15.0"
+tensorflow-metal = "1.1.0"
+# REMOVE the plain "tensorflow" line if present
+keras = "^2.15.0"
+
+
+[tool.poetry.group.dev.dependencies]
+ipykernel = "^6.29.5"
+jupyter = "^1.0.0"
+pytest = "^8.3.2"
+black = "^24.8.0"
+ruff = "^0.6.9"
+
+
+[build-system]
+requires = ["poetry-core>=1.0.0"]
+build-backend = "poetry.core.masonry.api"
